@@ -1,4 +1,4 @@
-public class intro {
+public class introMethod {
 
     // sem retorno (void), sem parâmetro
     static void saudar() {
