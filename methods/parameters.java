@@ -1,4 +1,4 @@
-public class parametros {
+public class parameters {
     // sem parâmetro
     static void linha() {
         System.out.println("-----");
