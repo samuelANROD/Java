@@ -48,3 +48,5 @@ public class methods {
         System.out.println(Foguete.total);   // 1
     }
 }
+
+// this é uma referência ao objeto atual, ou seja, à própria instância da classe
