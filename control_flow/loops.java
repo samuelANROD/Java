@@ -20,7 +20,7 @@ public class loops {
         Scanner sc = new Scanner(System.in);
         String texto = "";
         while (!texto.equals("sair")) {
-            System.out.print("Digite algo: ");
+            System.out.print("Digite algo: (se quiser sair digite 'sair')");
             texto = sc.nextLine();
         }
 
